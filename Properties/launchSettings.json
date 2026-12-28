@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "WhatsAppQNotchBridge (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "WhatsAppQNotchBridge (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}

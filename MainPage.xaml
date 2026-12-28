@@ -1,0 +1,64 @@
+<Page
+    x:Class="WhatsAppQNotchBridge.MainPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Grid Padding="24">
+        <StackPanel Spacing="16">
+
+            <TextBlock
+                Text="WhatsApp QNotch Bridge"
+                FontSize="28"
+                FontWeight="Bold" />
+
+            <TextBlock
+                Text="Notification Listener"
+                FontSize="18" />
+
+            <TextBlock
+                x:Name="StatusText"
+                Text="Status: Not started"
+                Foreground="Orange" />
+
+            <Button
+                x:Name="StartButton"
+                Content="Enable Notification Listener"
+                Click="StartButton_Click"
+                HorizontalAlignment="Left" />
+<StackPanel Spacing="8">
+
+    <TextBlock
+        Text="Windows Startup"
+        FontSize="18"
+        FontWeight="SemiBold" />
+
+    <TextBlock
+        x:Name="StartupStatusText"
+        Text="Startup: Disabled" />
+
+    <Button
+        x:Name="EnableStartupButton"
+        Content="Enable Auto-start"
+        Click="EnableStartup_Click"
+        HorizontalAlignment="Left" />
+
+    <Button
+        x:Name="DisableStartupButton"
+        Content="Disable Auto-start"
+        Click="DisableStartup_Click"
+        HorizontalAlignment="Left" />
+
+</StackPanel>
+
+            <TextBlock
+                Text="Incoming Notifications"
+                FontSize="18"
+                FontWeight="SemiBold" />
+
+            <ListView
+                x:Name="NotificationList"
+                MaxHeight="400" />
+
+        </StackPanel>
+    </Grid>
+</Page>
